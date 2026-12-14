@@ -270,3 +270,7 @@ results/             committed eval output
 ## License
 
 MIT © 2026 Vishal Kumar
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
