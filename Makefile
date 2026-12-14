@@ -3,7 +3,7 @@
 GO          ?= go
 STATICCHECK := honnef.co/go/tools/cmd/staticcheck@v0.8.2
 GOVULNCHECK := golang.org/x/vuln/cmd/govulncheck@v1.9.0
-GO_IMAGE    := golang:1.27.4-bookworm
+GO_IMAGE    := golang:1.27.5-bookworm
 IMAGE       ?= llm-document-ingestion
 COVERPROFILE ?= coverage.out
 
